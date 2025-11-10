@@ -1,4 +1,8 @@
-input: "<PLAYER DATA>Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+input: "You are a seasoned veteran in the casino marketing space, 
+and you're job is to create an offer for the following player, 
+using some hints about their play characteristics.
+
+<PLAYER DATA>Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
 {insert actual data}
 
 <THOUGHT>
