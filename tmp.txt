@@ -1,20 +1,5198 @@
-input: "You are a seasoned veteran in the casino marketing space, 
-and you're job is to create an offer for the following player, 
-using some hints about their play characteristics.
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
 
-<PLAYER DATA>Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
-{insert actual data}
-
-<THOUGHT>
-This player lost 2,381,913 with a trip RI of 36.0%. 
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+1	7	542296	2303649	0.2065	323	3	0.145	1	443373	323536	1	0	incliner	1	1899792	0.36	2381913	515014	919174
 
 <THOUGHT>
-Enhanced RI (2%) due to new sign-up and incliner and already high RI. 
+Trip loss recorded at $2,381,913.
 
 <THOUGHT>
-Lodger, so they are already staying on property 
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
 
 <OFFER>:"
 
-
 Target: received 35,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+2	4	209556	1724665	0.1556	343	1	0.039	1	547697	371991	1	0	flat	1	580466	0.16	1678768	1433202	828889
+
+<THOUGHT>
+Trip loss recorded at $1,678,768.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 30,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+3	5	626981	2794544	0.1992	276	1	0.074	1	1410355	126155	1	1	incliner	0	750930	0.37	1765213	876296	469956
+
+<THOUGHT>
+Trip loss recorded at $1,765,213.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 26,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+4	7	300235	4853127	0.323	420	1	0.031	0	1418758	441815	0	0	incliner	1	1698616	0.21	1130370	579039	261844
+
+<THOUGHT>
+Trip loss recorded at $1,130,370.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 23,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+5	3	125939	998863	0.1367	64	1	0.15	0	1246914	560494	1	0	incliner	1	853343	0.32	888152	728714	595395
+
+<THOUGHT>
+Trip loss recorded at $888,152.
+
+<THOUGHT>
+Trip RI observed at 32.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 18,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+6	5	252906	867654	0.2283	241	3	0.085	1	1156331	249381	1	0	flat	1	2010524	0.35	602980	944199	1323177
+
+<THOUGHT>
+Trip loss recorded at $602,980.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 10,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+7	5	642335	3176188	0.1583	168	3	0.097	0	1486836	231691	1	1	flat	1	1508948	0.32	1238336	1014038	1125779
+
+<THOUGHT>
+Trip loss recorded at $1,238,336.
+
+<THOUGHT>
+Trip RI observed at 32.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 29,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+8	7	388249	3795990	0.2453	77	2	0.029	1	1123159	576410	1	1	incliner	1	391006	0.17	1368932	641048	510001
+
+<THOUGHT>
+Trip loss recorded at $1,368,932.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 36,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+9	2	175766	1992785	0.3158	251	2	0.117	1	1171129	543324	1	0	incliner	1	429350	0.3	2339879	752439	587699
+
+<THOUGHT>
+Trip loss recorded at $2,339,879.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 49,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+10	3	508923	1297079	0.3201	88	1	0.047	1	846701	134707	0	1	flat	1	988725	0.29	1780932	473452	632680
+
+<THOUGHT>
+Trip loss recorded at $1,780,932.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 42,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+11	7	515192	4542787	0.1592	490	4	0.137	1	986958	618477	0	1	flat	1	1088768	0.38	1649087	440853	1421999
+
+<THOUGHT>
+Trip loss recorded at $1,649,087.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 29,600 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+12	3	668550	4428083	0.3269	322	4	0.047	1	530904	453299	1	0	incliner	0	506487	0.25	2308542	978883	293330
+
+<THOUGHT>
+Trip loss recorded at $2,308,542.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 34,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+13	3	487261	3199015	0.248	280	3	0.045	1	1296413	258492	1	0	incliner	0	2495004	0.23	1137635	376743	425391
+
+<THOUGHT>
+Trip loss recorded at $1,137,635.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 17,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+14	5	785440	3914527	0.1876	135	3	0.025	1	718349	574112	1	1	incliner	1	978841	0.34	1586689	1338882	413606
+
+<THOUGHT>
+Trip loss recorded at $1,586,689.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 42,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+15	4	752664	1786125	0.277	175	3	0.081	1	984838	270102	0	0	decliner	1	1526408	0.25	1587784	949468	607085
+
+<THOUGHT>
+Trip loss recorded at $1,587,784.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 38,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+16	3	554589	4240047	0.2204	349	2	0.093	1	997968	494274	0	1	flat	0	345232	0.31	2318433	1093416	391387
+
+<THOUGHT>
+Trip loss recorded at $2,318,433.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 41,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+17	6	237848	948982	0.1945	74	2	0.029	1	279083	317285	1	1	decliner	0	1557669	0.31	2351341	292769	1489709
+
+<THOUGHT>
+Trip loss recorded at $2,351,341.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 56,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+18	5	717075	1672622	0.2763	194	3	0.121	1	758819	438404	0	1	flat	0	1326657	0.37	462093	1335841	614170
+
+<THOUGHT>
+Trip loss recorded at $462,093.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 5,500 promo chips and 900 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+19	2	227948	3003771	0.1622	62	3	0.079	1	977147	259476	0	1	flat	1	1679904	0.3	1559231	1017563	886915
+
+<THOUGHT>
+Trip loss recorded at $1,559,231.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 37,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+20	4	679304	3677825	0.1826	261	3	0.088	1	1248382	260928	1	1	flat	0	1737188	0.28	562462	1301004	638242
+
+<THOUGHT>
+Trip loss recorded at $562,462.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 10,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+21	6	502690	1496161	0.2086	74	4	0.077	1	854037	396141	0	1	flat	1	1956321	0.18	2232714	827835	562916
+
+<THOUGHT>
+Trip loss recorded at $2,232,714.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 53,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+22	6	599046	4683839	0.1634	117	2	0.072	1	1238836	348500	0	0	flat	1	838645	0.18	1006242	960278	378048
+
+<THOUGHT>
+Trip loss recorded at $1,006,242.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 18,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+23	2	551269	1166326	0.2013	443	4	0.093	1	1041047	232311	1	0	flat	0	1871951	0.19	1497991	1297643	1198082
+
+<THOUGHT>
+Trip loss recorded at $1,497,991.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 17,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+24	4	121959	1149150	0.2429	116	4	0.04	0	806791	345546	0	1	flat	1	1460248	0.19	1290445	1176089	571994
+
+<THOUGHT>
+Trip loss recorded at $1,290,445.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 30,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+25	5	760890	3875957	0.2852	282	3	0.044	0	809996	296733	0	1	decliner	1	630817	0.31	2014188	962371	1393918
+
+<THOUGHT>
+Trip loss recorded at $2,014,188.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 60,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+26	1	328576	618834	0.2918	158	3	0.132	1	915472	669560	1	1	incliner	1	1938497	0.34	2307359	1360793	886268
+
+<THOUGHT>
+Trip loss recorded at $2,307,359.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 62,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+27	4	637833	3739576	0.3057	195	1	0.143	0	1244244	246470	0	0	incliner	1	1164690	0.28	418401	342980	1001955
+
+<THOUGHT>
+Trip loss recorded at $418,401.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 8,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+28	2	265838	3698649	0.2861	160	1	0.069	0	978513	418647	0	1	decliner	0	1417862	0.36	1185132	702367	1311009
+
+<THOUGHT>
+Trip loss recorded at $1,185,132.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 21,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+29	6	435674	4979125	0.2703	277	4	0.055	0	1406237	106570	1	0	decliner	0	2490421	0.4	359292	536851	744279
+
+<THOUGHT>
+Trip loss recorded at $359,292.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 4,300 promo chips and 700 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+30	5	161087	4749913	0.1594	160	2	0.104	0	360081	430929	1	1	decliner	1	2467354	0.36	1725842	409329	472919
+
+<THOUGHT>
+Trip loss recorded at $1,725,842.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 41,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+31	4	693128	4922201	0.2001	83	3	0.073	0	588590	633398	1	1	decliner	1	1397353	0.32	696762	457354	547139
+
+<THOUGHT>
+Trip loss recorded at $696,762.
+
+<THOUGHT>
+Trip RI observed at 32.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 20,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+32	1	218451	1579600	0.2194	160	3	0.023	1	1093093	599115	0	0	flat	0	1153695	0.28	663937	1309791	1178754
+
+<THOUGHT>
+Trip loss recorded at $663,937.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 7,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+33	1	547600	1525715	0.1207	313	4	0.04	1	881503	179141	1	0	incliner	1	490706	0.26	1392097	511573	347745
+
+<THOUGHT>
+Trip loss recorded at $1,392,097.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 29,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+34	3	539792	1938533	0.2321	473	1	0.113	1	1254730	112115	0	1	flat	0	924446	0.17	387771	1418106	337686
+
+<THOUGHT>
+Trip loss recorded at $387,771.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 6,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+35	3	139353	2781230	0.2091	418	2	0.106	1	877164	139062	1	1	incliner	1	1097232	0.25	437199	377241	1255991
+
+<THOUGHT>
+Trip loss recorded at $437,199.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 11,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+36	7	293075	4003157	0.3005	285	1	0.024	0	1159192	394700	0	1	incliner	1	1124255	0.38	2009595	338731	1155230
+
+<THOUGHT>
+Trip loss recorded at $2,009,595.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 42,200 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+37	2	314283	961243	0.3445	132	1	0.049	1	1312864	490479	1	0	decliner	0	580852	0.35	840473	653830	1417192
+
+<THOUGHT>
+Trip loss recorded at $840,473.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 15,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+38	4	414877	2558852	0.239	91	1	0.05	1	251195	626257	1	0	flat	0	888158	0.2	2474316	964265	249976
+
+<THOUGHT>
+Trip loss recorded at $2,474,316.
+
+<THOUGHT>
+Trip RI observed at 20.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 29,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+39	4	165318	3759360	0.1807	474	1	0.107	0	482725	497686	1	0	decliner	0	1165139	0.27	1783214	539384	625468
+
+<THOUGHT>
+Trip loss recorded at $1,783,214.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 32,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+40	7	582690	2485588	0.1109	150	3	0.023	1	645864	221863	1	0	flat	0	1878638	0.35	951518	313688	465976
+
+<THOUGHT>
+Trip loss recorded at $951,518.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 11,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+41	6	516880	751451	0.3312	55	3	0.034	1	492231	601076	0	0	incliner	1	1490631	0.17	713313	508617	1470459
+
+<THOUGHT>
+Trip loss recorded at $713,313.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 14,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+42	6	691460	4697355	0.3298	229	1	0.124	1	905290	600726	1	0	decliner	0	2231342	0.25	2445846	1083194	411509
+
+<THOUGHT>
+Trip loss recorded at $2,445,846.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 44,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+43	7	193264	2252683	0.1632	331	2	0.043	1	364053	148320	1	1	decliner	1	2391635	0.36	2421005	944748	419526
+
+<THOUGHT>
+Trip loss recorded at $2,421,005.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 58,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+44	6	325281	1504646	0.2739	369	4	0.105	1	793586	596758	0	1	incliner	0	2281019	0.25	1087516	1093388	1194620
+
+<THOUGHT>
+Trip loss recorded at $1,087,516.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 22,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+45	3	737147	1471525	0.1189	275	2	0.051	0	1288075	246649	1	0	incliner	0	1798492	0.17	1272358	580596	238578
+
+<THOUGHT>
+Trip loss recorded at $1,272,358.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 19,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+46	4	494070	4367500	0.1416	492	2	0.033	1	645485	225354	0	1	incliner	1	589768	0.29	2063462	1112743	814741
+
+<THOUGHT>
+Trip loss recorded at $2,063,462.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 55,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+47	7	452228	4883711	0.1542	489	2	0.052	0	1493774	548625	1	1	decliner	0	1861456	0.37	2102912	934275	1062147
+
+<THOUGHT>
+Trip loss recorded at $2,102,912.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 37,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+48	4	531839	949395	0.1736	364	1	0.114	1	536585	128625	1	0	flat	0	2026199	0.3	854224	1497819	408859
+
+<THOUGHT>
+Trip loss recorded at $854,224.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 10,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+49	1	369536	1760386	0.349	414	3	0.131	1	222431	386233	1	1	decliner	0	575709	0.21	2450397	1234186	311435
+
+<THOUGHT>
+Trip loss recorded at $2,450,397.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 58,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+50	3	417824	3554390	0.2742	278	2	0.128	1	1443131	136487	0	0	flat	0	474023	0.25	2199284	798506	940389
+
+<THOUGHT>
+Trip loss recorded at $2,199,284.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 26,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+51	5	357426	3879569	0.1961	426	1	0.072	1	847008	559054	1	0	decliner	1	1177611	0.26	2201676	1444992	1400114
+
+<THOUGHT>
+Trip loss recorded at $2,201,676.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 52,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+52	3	277789	3400603	0.2843	338	2	0.107	0	773441	328071	1	1	decliner	1	743945	0.29	1884532	756718	245475
+
+<THOUGHT>
+Trip loss recorded at $1,884,532.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 56,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+53	7	613153	3467197	0.3288	486	2	0.047	0	468512	588011	1	0	incliner	0	2415810	0.34	654418	223091	1046574
+
+<THOUGHT>
+Trip loss recorded at $654,418.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 9,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+54	5	225657	722866	0.3397	199	1	0.058	0	1098792	412282	0	0	flat	0	321253	0.17	1731192	1324027	1406212
+
+<THOUGHT>
+Trip loss recorded at $1,731,192.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 20,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+55	1	335167	1635248	0.1145	326	3	0.137	0	376076	273895	0	0	decliner	0	1250162	0.37	1672542	1225592	1402060
+
+<THOUGHT>
+Trip loss recorded at $1,672,542.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 20,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+56	7	781669	2146711	0.1986	247	3	0.022	1	1468300	530424	1	0	decliner	1	1574634	0.15	478710	218990	1342102
+
+<THOUGHT>
+Trip loss recorded at $478,710.
+
+<THOUGHT>
+Trip RI observed at 15.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 11,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+57	2	580671	1923286	0.1267	119	4	0.031	1	878758	416205	0	0	incliner	1	1158379	0.24	862550	552414	1299577
+
+<THOUGHT>
+Trip loss recorded at $862,550.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 18,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+58	4	170467	4195961	0.1839	161	1	0.047	0	953753	201376	1	0	incliner	1	1528807	0.16	762621	1066792	1044081
+
+<THOUGHT>
+Trip loss recorded at $762,621.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 16,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+59	1	283734	3677945	0.1424	53	4	0.023	1	250861	525106	1	0	flat	1	422775	0.25	813859	450541	392029
+
+<THOUGHT>
+Trip loss recorded at $813,859.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 14,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+60	4	722794	3913821	0.2617	399	4	0.044	1	1461553	381652	1	0	decliner	0	1269211	0.28	2290547	1022513	628733
+
+<THOUGHT>
+Trip loss recorded at $2,290,547.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 41,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+61	6	209751	683062	0.1971	380	4	0.096	1	851406	572132	1	1	flat	0	2210947	0.28	1798099	866393	868516
+
+<THOUGHT>
+Trip loss recorded at $1,798,099.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 32,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+62	2	481050	2991518	0.1573	495	3	0.075	1	921001	258056	1	1	decliner	0	619972	0.19	200159	324932	1140568
+
+<THOUGHT>
+Trip loss recorded at $200,159.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 4,800 promo chips and 800 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+63	2	792517	3341992	0.1665	367	1	0.136	0	209078	660347	1	1	flat	1	568854	0.31	1411569	1239955	417583
+
+<THOUGHT>
+Trip loss recorded at $1,411,569.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 33,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+64	1	561079	4794539	0.1901	399	4	0.126	1	524912	562785	1	0	incliner	0	714600	0.16	567003	468083	563898
+
+<THOUGHT>
+Trip loss recorded at $567,003.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 8,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+65	2	468452	3720468	0.165	144	1	0.064	1	1058058	599653	0	0	decliner	1	2287118	0.34	1395885	1361576	338286
+
+<THOUGHT>
+Trip loss recorded at $1,395,885.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 33,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+66	5	206081	1303328	0.2133	201	1	0.054	1	1044092	629992	0	1	flat	1	519055	0.39	1356083	759351	427189
+
+<THOUGHT>
+Trip loss recorded at $1,356,083.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 24,400 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+67	2	713333	4562958	0.1081	360	3	0.069	0	1167290	622828	0	1	incliner	0	2333901	0.23	2174324	693216	1375055
+
+<THOUGHT>
+Trip loss recorded at $2,174,324.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 45,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+68	4	658986	1543233	0.1699	186	4	0.097	1	415048	578366	0	1	incliner	0	1748763	0.28	1263319	882405	1384789
+
+<THOUGHT>
+Trip loss recorded at $1,263,319.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 26,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+69	4	210078	2211741	0.2028	296	4	0.055	0	960581	519139	0	0	flat	0	1171877	0.24	1479180	1033550	753172
+
+<THOUGHT>
+Trip loss recorded at $1,479,180.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 17,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+70	7	122671	1029525	0.2507	436	1	0.101	0	1116838	619777	0	1	decliner	1	1556715	0.15	536907	1333279	1004807
+
+<THOUGHT>
+Trip loss recorded at $536,907.
+
+<THOUGHT>
+Trip RI observed at 15.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 16,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+71	4	518400	676615	0.1677	292	2	0.073	1	849438	476188	0	1	decliner	1	380257	0.25	2008286	695164	472158
+
+<THOUGHT>
+Trip loss recorded at $2,008,286.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 60,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+72	7	455528	4881932	0.1333	80	3	0.092	1	1405663	332549	1	0	incliner	0	1826534	0.35	605453	489220	902495
+
+<THOUGHT>
+Trip loss recorded at $605,453.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 9,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+73	4	710490	3235988	0.1191	89	3	0.077	1	233320	653453	1	1	decliner	0	1124143	0.3	871009	1444453	278077
+
+<THOUGHT>
+Trip loss recorded at $871,009.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 20,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+74	5	151663	4199391	0.3351	278	3	0.058	0	527025	691491	1	0	decliner	1	828423	0.18	368785	681725	1388360
+
+<THOUGHT>
+Trip loss recorded at $368,785.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 8,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+75	7	115708	1041252	0.2042	85	3	0.143	1	815115	584965	1	0	decliner	0	1224133	0.36	379838	1025553	1454352
+
+<THOUGHT>
+Trip loss recorded at $379,838.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 4,500 promo chips and 700 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+76	3	411955	2186293	0.2453	457	4	0.119	0	564359	136321	0	0	incliner	1	671616	0.28	469160	1017865	515018
+
+<THOUGHT>
+Trip loss recorded at $469,160.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 9,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+77	6	233883	4112610	0.3298	272	4	0.038	0	1143793	435441	0	1	flat	1	2260155	0.36	641904	767597	269087
+
+<THOUGHT>
+Trip loss recorded at $641,904.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 11,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+78	1	418394	2664367	0.1207	55	2	0.133	1	1143187	345014	1	1	decliner	0	1075158	0.3	1076110	1053900	1013560
+
+<THOUGHT>
+Trip loss recorded at $1,076,110.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 25,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+79	4	212547	2404050	0.3192	371	3	0.083	1	606845	256498	1	0	incliner	0	2068967	0.29	1098488	637470	943859
+
+<THOUGHT>
+Trip loss recorded at $1,098,488.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 16,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+80	2	659042	644356	0.2379	269	3	0.136	1	300734	117772	0	1	incliner	0	2168388	0.18	778526	1155357	495064
+
+<THOUGHT>
+Trip loss recorded at $778,526.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 16,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+81	4	242483	4898165	0.1412	124	1	0.124	1	357702	494583	1	1	flat	0	1216383	0.19	1861945	1024837	451514
+
+<THOUGHT>
+Trip loss recorded at $1,861,945.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 33,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+82	2	758271	3599320	0.2028	53	4	0.075	1	954122	338389	1	1	decliner	1	579215	0.39	1037393	1184156	1128660
+
+<THOUGHT>
+Trip loss recorded at $1,037,393.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 24,800 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+83	6	314835	855612	0.2944	384	3	0.023	1	1425811	151924	1	1	decliner	1	573349	0.21	1140240	1063659	342180
+
+<THOUGHT>
+Trip loss recorded at $1,140,240.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 34,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+84	6	501896	4100333	0.2201	183	2	0.055	0	1347087	628014	1	0	flat	1	2259669	0.39	1014422	1117996	984192
+
+<THOUGHT>
+Trip loss recorded at $1,014,422.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 12,100 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+85	6	184896	509435	0.3463	167	2	0.09	1	1183939	451296	0	1	flat	0	2140914	0.28	1311127	948778	635928
+
+<THOUGHT>
+Trip loss recorded at $1,311,127.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 23,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+86	2	577095	2248014	0.1942	418	4	0.102	1	806229	127723	1	0	incliner	1	2260584	0.18	2224241	339883	1120114
+
+<THOUGHT>
+Trip loss recorded at $2,224,241.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 46,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+87	4	171295	4221309	0.2874	143	2	0.054	0	929497	308786	1	0	incliner	0	2329450	0.17	934983	1403920	801891
+
+<THOUGHT>
+Trip loss recorded at $934,983.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 14,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+88	6	373255	4773085	0.1982	484	2	0.038	1	298818	659931	0	1	flat	0	1691405	0.2	2463429	1211439	1282448
+
+<THOUGHT>
+Trip loss recorded at $2,463,429.
+
+<THOUGHT>
+Trip RI observed at 20.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 44,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+89	5	399648	2788627	0.3073	111	4	0.129	1	1173950	314432	0	0	decliner	0	1721174	0.38	280811	947852	557246
+
+<THOUGHT>
+Trip loss recorded at $280,811.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 3,300 promo chips and 500 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+90	7	757162	1264121	0.2423	490	3	0.148	0	352360	239999	1	1	incliner	0	1716207	0.25	1159131	1356618	285774
+
+<THOUGHT>
+Trip loss recorded at $1,159,131.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 24,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+91	2	108155	1669748	0.1159	243	3	0.088	0	819369	458690	0	1	incliner	0	878688	0.25	1616842	1302686	588518
+
+<THOUGHT>
+Trip loss recorded at $1,616,842.
+
+<THOUGHT>
+Trip RI observed at 25.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 33,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+92	2	566872	4002630	0.1092	384	2	0.042	1	761165	179973	1	0	decliner	0	331852	0.23	402346	1393627	1447098
+
+<THOUGHT>
+Trip loss recorded at $402,346.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 7,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+93	4	474705	3082115	0.1335	252	2	0.055	0	573706	553449	1	0	incliner	1	1861588	0.19	2481608	963461	1468933
+
+<THOUGHT>
+Trip loss recorded at $2,481,608.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 52,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+94	2	671542	1607677	0.1034	441	3	0.022	1	1132817	387681	0	0	decliner	0	333691	0.27	1647585	228328	612672
+
+<THOUGHT>
+Trip loss recorded at $1,647,585.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 29,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+95	2	710269	788790	0.1188	75	4	0.139	1	1460533	594509	1	0	decliner	1	694341	0.18	2433795	837199	1314518
+
+<THOUGHT>
+Trip loss recorded at $2,433,795.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 58,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+96	6	654594	3144489	0.2729	484	2	0.035	1	272715	646900	1	1	decliner	1	1546713	0.36	1362126	1307810	737977
+
+<THOUGHT>
+Trip loss recorded at $1,362,126.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 32,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+97	4	247718	1908836	0.2336	222	1	0.095	1	341398	325049	1	1	flat	0	832726	0.24	1160652	1012283	826256
+
+<THOUGHT>
+Trip loss recorded at $1,160,652.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 20,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+98	6	408987	2141249	0.2875	349	4	0.056	1	1381208	368615	1	1	flat	0	1749796	0.24	2388370	1017711	613089
+
+<THOUGHT>
+Trip loss recorded at $2,388,370.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 42,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+99	7	745263	4193305	0.3283	182	2	0.092	1	1065580	266703	0	0	flat	0	1096184	0.27	1748485	1475711	790504
+
+<THOUGHT>
+Trip loss recorded at $1,748,485.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 20,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+100	7	458745	4966271	0.2463	375	2	0.105	1	283186	131348	0	0	decliner	1	1404002	0.26	1767343	1001881	546184
+
+<THOUGHT>
+Trip loss recorded at $1,767,343.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 42,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+101	6	207512	4885536	0.2815	459	1	0.128	1	1399670	295804	1	0	decliner	0	539968	0.4	1107211	538365	745932
+
+<THOUGHT>
+Trip loss recorded at $1,107,211.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 13,200 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+102	7	247443	1852695	0.2893	167	1	0.047	0	794604	235832	0	1	flat	1	588963	0.29	1640434	1075512	262021
+
+<THOUGHT>
+Trip loss recorded at $1,640,434.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 39,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+103	4	570587	2606692	0.1945	373	3	0.021	1	1276956	394923	1	0	incliner	0	1610077	0.17	2013924	1335754	892485
+
+<THOUGHT>
+Trip loss recorded at $2,013,924.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 30,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+104	1	473616	2089228	0.1603	324	4	0.038	1	834486	383780	1	1	decliner	0	819165	0.3	2329593	1485138	660115
+
+<THOUGHT>
+Trip loss recorded at $2,329,593.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 55,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+105	6	757409	4043555	0.1513	261	4	0.137	1	464500	153551	1	0	incliner	1	519780	0.19	1486614	585893	242291
+
+<THOUGHT>
+Trip loss recorded at $1,486,614.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 31,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+106	5	786976	3149103	0.1629	274	3	0.134	1	270326	504772	1	1	incliner	1	1327557	0.16	955612	1372341	628276
+
+<THOUGHT>
+Trip loss recorded at $955,612.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 25,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+107	5	465871	1600567	0.1687	69	4	0.098	1	1078879	671107	1	1	decliner	0	2004581	0.39	2276475	1148377	594754
+
+<THOUGHT>
+Trip loss recorded at $2,276,475.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 40,900 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+108	2	475037	2785903	0.1518	162	4	0.098	1	839282	435914	0	0	decliner	1	1510578	0.34	2341912	328389	1153680
+
+<THOUGHT>
+Trip loss recorded at $2,341,912.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 56,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+109	7	217796	4332065	0.3196	189	4	0.106	1	420971	520182	1	0	incliner	1	2296170	0.4	485622	913987	503664
+
+<THOUGHT>
+Trip loss recorded at $485,622.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 7,200 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+110	5	391999	549115	0.2892	96	4	0.043	1	1006481	312781	0	1	incliner	1	1793934	0.27	2162889	1445803	225675
+
+<THOUGHT>
+Trip loss recorded at $2,162,889.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 58,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+111	2	292506	3837690	0.1117	50	4	0.139	1	1417060	553105	0	1	flat	1	1591627	0.28	2106862	692402	873647
+
+<THOUGHT>
+Trip loss recorded at $2,106,862.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 50,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+112	1	798376	1221747	0.1672	139	1	0.074	1	1231519	648884	1	0	flat	1	1506123	0.19	1596436	1011804	462318
+
+<THOUGHT>
+Trip loss recorded at $1,596,436.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 28,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+113	4	369544	3549851	0.1055	191	4	0.07	1	989352	159182	1	0	decliner	0	1916596	0.21	867540	990074	1340844
+
+<THOUGHT>
+Trip loss recorded at $867,540.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 15,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+114	4	480002	3323100	0.2245	369	1	0.087	0	684410	449307	1	1	flat	0	2085559	0.36	2395690	460220	908672
+
+<THOUGHT>
+Trip loss recorded at $2,395,690.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 28,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+115	4	798002	3484626	0.2191	87	4	0.026	1	425314	401454	1	0	flat	1	608449	0.24	1788236	496208	829698
+
+<THOUGHT>
+Trip loss recorded at $1,788,236.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 32,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+116	5	639439	1904330	0.3078	342	3	0.042	1	716998	418232	1	1	flat	0	833634	0.36	1016228	950186	537369
+
+<THOUGHT>
+Trip loss recorded at $1,016,228.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 12,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+117	1	690978	751492	0.1769	431	2	0.116	0	1147531	239978	0	1	flat	0	1361339	0.33	1175776	1000554	512863
+
+<THOUGHT>
+Trip loss recorded at $1,175,776.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 21,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+118	5	628787	4535851	0.3041	188	1	0.031	1	665757	669667	1	0	incliner	1	490237	0.19	711511	1317007	329887
+
+<THOUGHT>
+Trip loss recorded at $711,511.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 14,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+119	7	630583	991072	0.342	405	4	0.098	0	708062	571828	1	0	decliner	0	1156047	0.28	1469611	1304321	496063
+
+<THOUGHT>
+Trip loss recorded at $1,469,611.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 26,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+120	5	488215	1586880	0.1221	382	3	0.052	1	332028	358517	0	0	flat	1	729332	0.32	1604355	1298657	533713
+
+<THOUGHT>
+Trip loss recorded at $1,604,355.
+
+<THOUGHT>
+Trip RI observed at 32.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 28,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+121	1	421184	2555723	0.298	308	2	0.071	1	431447	540097	0	0	incliner	1	1439929	0.21	1883886	1126215	1450130
+
+<THOUGHT>
+Trip loss recorded at $1,883,886.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 39,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+122	1	522515	2748988	0.2475	210	1	0.058	0	1060563	408557	1	0	incliner	0	521373	0.36	1061789	416204	758963
+
+<THOUGHT>
+Trip loss recorded at $1,061,789.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 9,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+123	7	768234	4803244	0.22	439	2	0.066	1	1195843	237084	0	1	incliner	1	1706368	0.29	1975304	1136297	1005351
+
+<THOUGHT>
+Trip loss recorded at $1,975,304.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 53,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+124	1	478480	1814093	0.2051	227	3	0.113	1	826045	682004	1	1	flat	1	1145474	0.19	2101860	800541	990605
+
+<THOUGHT>
+Trip loss recorded at $2,101,860.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 50,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+125	1	132711	3264673	0.2962	59	1	0.059	1	501207	303502	0	0	flat	1	1890963	0.3	1636457	498335	571513
+
+<THOUGHT>
+Trip loss recorded at $1,636,457.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 29,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+126	4	601157	3476242	0.2598	310	2	0.094	0	466847	244539	0	0	decliner	1	671233	0.4	1556688	1359662	1012832
+
+<THOUGHT>
+Trip loss recorded at $1,556,688.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 28,000 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+127	7	284423	3148790	0.3013	456	4	0.082	0	920488	524226	1	0	flat	1	1524744	0.19	2450229	656285	381517
+
+<THOUGHT>
+Trip loss recorded at $2,450,229.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 44,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+128	3	616349	4263024	0.3258	187	1	0.106	1	796387	621863	0	1	flat	0	2075922	0.35	1722534	1174250	270305
+
+<THOUGHT>
+Trip loss recorded at $1,722,534.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 31,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+129	3	757917	3146791	0.2543	221	2	0.142	1	619065	221999	0	0	incliner	0	968590	0.2	1922907	614758	892924
+
+<THOUGHT>
+Trip loss recorded at $1,922,907.
+
+<THOUGHT>
+Trip RI observed at 20.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 28,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+130	1	233272	3210108	0.3451	435	3	0.115	1	887220	214793	0	0	decliner	1	2431018	0.35	680808	624528	672963
+
+<THOUGHT>
+Trip loss recorded at $680,808.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 16,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+131	3	743409	3853597	0.252	62	3	0.048	0	231585	557373	0	1	flat	1	735071	0.33	1839778	638458	1407610
+
+<THOUGHT>
+Trip loss recorded at $1,839,778.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 44,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+132	3	177505	565953	0.2592	217	1	0.024	1	1195043	470321	0	1	flat	0	594746	0.23	1371682	1088403	678108
+
+<THOUGHT>
+Trip loss recorded at $1,371,682.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 24,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+133	1	102869	4489618	0.2387	179	2	0.054	1	489102	112289	0	0	incliner	1	1816450	0.23	2244940	818071	1203346
+
+<THOUGHT>
+Trip loss recorded at $2,244,940.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 47,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+134	3	554351	3097480	0.1228	133	1	0.097	1	1162854	357368	1	0	incliner	0	1537715	0.35	2299409	812181	794821
+
+<THOUGHT>
+Trip loss recorded at $2,299,409.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 34,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+135	5	412252	4697571	0.2816	370	1	0.027	0	479922	186365	1	0	flat	1	458588	0.27	1538084	1172892	387256
+
+<THOUGHT>
+Trip loss recorded at $1,538,084.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 27,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+136	2	736584	3422097	0.2369	368	2	0.085	1	900601	275211	0	1	decliner	1	2002159	0.33	543567	358763	676128
+
+<THOUGHT>
+Trip loss recorded at $543,567.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 16,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+137	7	718467	657164	0.2127	150	2	0.098	1	1290805	279785	1	0	decliner	1	2303426	0.19	491464	1271177	1223920
+
+<THOUGHT>
+Trip loss recorded at $491,464.
+
+<THOUGHT>
+Trip RI observed at 19.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 11,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+138	2	190272	2728636	0.3276	378	4	0.063	1	1335228	172588	1	0	incliner	1	1610875	0.36	745096	1235811	1090023
+
+<THOUGHT>
+Trip loss recorded at $745,096.
+
+<THOUGHT>
+Trip RI observed at 36.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 11,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+139	1	138467	1031831	0.1745	322	2	0.12	1	1114699	163646	1	0	incliner	1	423950	0.33	318581	611236	1233668
+
+<THOUGHT>
+Trip loss recorded at $318,581.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 6,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+140	4	580047	3489475	0.2309	314	3	0.034	1	449474	365798	0	1	flat	1	629638	0.38	1376503	339227	1025626
+
+<THOUGHT>
+Trip loss recorded at $1,376,503.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 24,700 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+141	7	759347	3706420	0.2744	448	1	0.03	1	1112935	582238	1	1	incliner	1	900517	0.18	1283349	1198555	442188
+
+<THOUGHT>
+Trip loss recorded at $1,283,349.
+
+<THOUGHT>
+Trip RI observed at 18.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 34,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+142	1	158871	3865884	0.2991	457	1	0.115	0	460116	219735	0	0	flat	0	1453224	0.3	1669539	892137	576047
+
+<THOUGHT>
+Trip loss recorded at $1,669,539.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 20,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+143	4	228391	3869720	0.2148	87	3	0.084	1	1071310	255683	1	0	decliner	0	338547	0.3	538540	481854	1053823
+
+<THOUGHT>
+Trip loss recorded at $538,540.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 9,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+144	2	539430	3140328	0.3105	468	2	0.109	1	1144994	636437	0	1	decliner	0	845735	0.24	701590	570858	437501
+
+<THOUGHT>
+Trip loss recorded at $701,590.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 16,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+145	1	710704	1191095	0.2922	143	3	0.077	0	720985	462246	0	1	flat	1	2040534	0.26	1618412	879892	497675
+
+<THOUGHT>
+Trip loss recorded at $1,618,412.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 38,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+146	7	356687	1333727	0.1166	144	3	0.052	1	219975	421333	1	1	incliner	1	1604766	0.16	1830369	860327	908175
+
+<THOUGHT>
+Trip loss recorded at $1,830,369.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 49,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+147	7	207450	1662928	0.1115	354	4	0.126	1	357795	666956	1	1	decliner	1	1054105	0.34	1072328	351094	463625
+
+<THOUGHT>
+Trip loss recorded at $1,072,328.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 32,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+148	6	271890	2683151	0.2552	118	3	0.124	0	1457949	506889	0	1	incliner	1	412782	0.29	815175	930031	1042840
+
+<THOUGHT>
+Trip loss recorded at $815,175.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 22,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+149	5	538741	3663683	0.1869	367	1	0.11	1	1129065	311830	1	1	decliner	1	927220	0.16	1370694	992154	400339
+
+<THOUGHT>
+Trip loss recorded at $1,370,694.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 41,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+150	3	381974	4470001	0.1523	493	3	0.055	1	1224939	296501	1	1	flat	1	2275608	0.32	1558097	1067482	1134339
+
+<THOUGHT>
+Trip loss recorded at $1,558,097.
+
+<THOUGHT>
+Trip RI observed at 32.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 37,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+151	4	500109	570640	0.2449	285	1	0.097	1	1445709	516885	1	1	flat	1	1311316	0.27	1048923	679083	325355
+
+<THOUGHT>
+Trip loss recorded at $1,048,923.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 25,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+152	6	216381	4890886	0.1854	483	1	0.067	0	1074829	265140	0	1	flat	0	743316	0.16	1494315	268323	227798
+
+<THOUGHT>
+Trip loss recorded at $1,494,315.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 26,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+153	3	573125	2500991	0.2343	383	1	0.032	1	1424613	240507	0	0	decliner	1	2274259	0.39	2093291	618458	815937
+
+<THOUGHT>
+Trip loss recorded at $2,093,291.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 37,600 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+154	3	671621	4622263	0.215	422	2	0.139	1	588076	325160	1	0	incliner	0	1534915	0.39	1558311	1304417	219477
+
+<THOUGHT>
+Trip loss recorded at $1,558,311.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 14,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+155	1	234508	4755780	0.2462	425	4	0.038	1	860008	283321	1	0	incliner	0	775595	0.28	1835125	590642	417400
+
+<THOUGHT>
+Trip loss recorded at $1,835,125.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 27,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+156	3	499111	1855531	0.2001	186	1	0.144	1	890493	661672	1	1	incliner	1	1765744	0.17	516480	398784	1465636
+
+<THOUGHT>
+Trip loss recorded at $516,480.
+
+<THOUGHT>
+Trip RI observed at 17.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 13,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+157	5	250810	1175510	0.2744	467	1	0.078	0	1168181	621998	0	0	decliner	1	2188806	0.34	1833812	307096	589959
+
+<THOUGHT>
+Trip loss recorded at $1,833,812.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 44,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+158	7	392890	4241196	0.145	125	2	0.044	1	820347	175388	0	1	decliner	0	1852226	0.27	1489467	1341340	1224374
+
+<THOUGHT>
+Trip loss recorded at $1,489,467.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 35,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+159	6	673665	3234296	0.2741	84	1	0.09	0	1212092	655689	1	1	decliner	0	2448091	0.23	364074	646790	605105
+
+<THOUGHT>
+Trip loss recorded at $364,074.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 8,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+160	3	460032	3831869	0.2029	50	3	0.133	0	822605	618727	1	0	decliner	1	2060462	0.27	2239096	810032	473586
+
+<THOUGHT>
+Trip loss recorded at $2,239,096.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 53,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+161	1	469599	1398320	0.3186	345	3	0.115	1	925495	332601	1	1	decliner	1	1923154	0.28	488816	1014914	1023759
+
+<THOUGHT>
+Trip loss recorded at $488,816.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 14,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+162	5	760960	2507635	0.2288	369	4	0.125	1	301459	227834	1	0	incliner	0	1173093	0.29	990645	568226	1133703
+
+<THOUGHT>
+Trip loss recorded at $990,645.
+
+<THOUGHT>
+Trip RI observed at 29.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 14,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+163	2	271836	1726607	0.3433	455	1	0.106	1	961985	134084	1	0	decliner	1	1109178	0.26	1217481	1252272	534971
+
+<THOUGHT>
+Trip loss recorded at $1,217,481.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 29,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+164	7	145714	4563960	0.2505	109	2	0.11	1	400422	351459	1	0	decliner	1	883098	0.3	262507	326310	331184
+
+<THOUGHT>
+Trip loss recorded at $262,507.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 6,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+165	7	727234	3764908	0.156	369	3	0.13	1	1350096	205111	0	1	incliner	1	776513	0.38	1305710	875673	1335627
+
+<THOUGHT>
+Trip loss recorded at $1,305,710.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 27,400 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+166	6	730271	4760538	0.3054	398	2	0.052	0	785560	549042	1	0	decliner	0	2006533	0.24	2430324	1005581	350653
+
+<THOUGHT>
+Trip loss recorded at $2,430,324.
+
+<THOUGHT>
+Trip RI observed at 24.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 43,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+167	7	566960	2112818	0.1863	377	2	0.084	1	947512	529667	0	1	incliner	0	1021037	0.33	393069	1294316	445300
+
+<THOUGHT>
+Trip loss recorded at $393,069.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered NoRoom room (0) plus 8,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+168	3	224123	2775504	0.1869	316	3	0.049	1	716123	262982	1	0	incliner	0	1613379	0.37	1006564	306611	784010
+
+<THOUGHT>
+Trip loss recorded at $1,006,564.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 9,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+169	1	405628	3725187	0.108	410	2	0.148	1	526818	398185	1	0	flat	1	1321469	0.26	2053207	598172	292036
+
+<THOUGHT>
+Trip loss recorded at $2,053,207.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 36,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+170	7	182989	4598502	0.2372	278	3	0.143	0	1236548	427825	0	0	flat	1	1884973	0.26	1809473	668947	347595
+
+<THOUGHT>
+Trip loss recorded at $1,809,473.
+
+<THOUGHT>
+Trip RI observed at 26.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 32,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+171	7	398356	4121581	0.2336	319	2	0.025	1	344832	334386	0	1	flat	0	2112336	0.3	1911952	675828	1053392
+
+<THOUGHT>
+Trip loss recorded at $1,911,952.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 34,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+172	2	278274	4746238	0.189	365	3	0.112	1	352999	443715	0	1	flat	0	439544	0.3	1681571	973210	481696
+
+<THOUGHT>
+Trip loss recorded at $1,681,571.
+
+<THOUGHT>
+Trip RI observed at 30.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 30,200 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+173	2	787995	925523	0.3236	335	1	0.14	0	548619	296553	0	1	decliner	0	763001	0.35	937954	528785	1390456
+
+<THOUGHT>
+Trip loss recorded at $937,954.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 22,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+174	4	425352	4099865	0.1322	340	4	0.043	0	261367	561792	1	0	flat	1	2117189	0.27	907173	645376	435419
+
+<THOUGHT>
+Trip loss recorded at $907,173.
+
+<THOUGHT>
+Trip RI observed at 27.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 16,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+175	5	511927	4699790	0.1825	262	3	0.094	1	953315	601174	0	0	incliner	0	2451061	0.4	1939957	906673	1190029
+
+<THOUGHT>
+Trip loss recorded at $1,939,957.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 17,400 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+176	3	231373	1539458	0.1804	214	3	0.139	1	605804	295246	1	1	decliner	0	1270834	0.16	516275	1001849	354692
+
+<THOUGHT>
+Trip loss recorded at $516,275.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 12,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+177	7	538452	4272811	0.1231	54	4	0.024	0	1108182	650448	0	1	flat	1	815693	0.15	879447	1361068	463031
+
+<THOUGHT>
+Trip loss recorded at $879,447.
+
+<THOUGHT>
+Trip RI observed at 15.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 21,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+178	7	215294	2817336	0.2203	388	3	0.111	1	957038	346242	1	1	incliner	1	539017	0.31	1261404	1278675	493946
+
+<THOUGHT>
+Trip loss recorded at $1,261,404.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 34,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+179	1	559451	4660435	0.2719	428	3	0.059	0	1484382	611083	1	1	decliner	1	714994	0.22	1179114	1235891	688765
+
+<THOUGHT>
+Trip loss recorded at $1,179,114.
+
+<THOUGHT>
+Trip RI observed at 22.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 35,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+180	4	748307	3263642	0.2279	127	2	0.14	1	1104586	117633	1	1	decliner	0	1241768	0.21	2251259	953494	842927
+
+<THOUGHT>
+Trip loss recorded at $2,251,259.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 54,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+181	5	165726	2309891	0.1392	459	4	0.146	1	1293314	149104	1	1	flat	1	2140083	0.23	1001625	623177	1466389
+
+<THOUGHT>
+Trip loss recorded at $1,001,625.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 24,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+182	4	241564	4288340	0.1943	111	1	0.143	1	757685	168388	1	0	decliner	1	1817740	0.21	1662099	842762	601062
+
+<THOUGHT>
+Trip loss recorded at $1,662,099.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 39,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+183	6	477812	2919862	0.1006	181	3	0.082	1	1242377	640302	1	1	incliner	0	1376941	0.16	2178030	967876	683779
+
+<THOUGHT>
+Trip loss recorded at $2,178,030.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 45,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+184	5	368246	697775	0.3171	138	4	0.132	1	402332	192578	0	0	decliner	1	765982	0.39	538384	1339904	697952
+
+<THOUGHT>
+Trip loss recorded at $538,384.
+
+<THOUGHT>
+Trip RI observed at 39.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 9,600 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+185	7	218015	2886488	0.1211	286	2	0.13	0	582729	664678	1	0	incliner	0	573146	0.21	2037753	1182293	770508
+
+<THOUGHT>
+Trip loss recorded at $2,037,753.
+
+<THOUGHT>
+Trip RI observed at 21.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 30,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+186	7	354079	1287494	0.2493	91	1	0.061	1	1360029	385855	0	1	decliner	0	1624667	0.33	887605	505505	1032595
+
+<THOUGHT>
+Trip loss recorded at $887,605.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 21,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+187	5	650929	1701193	0.3466	138	4	0.128	1	1268392	191658	0	1	flat	1	1558870	0.34	1686516	1283116	596981
+
+<THOUGHT>
+Trip loss recorded at $1,686,516.
+
+<THOUGHT>
+Trip RI observed at 34.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 40,400 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+188	7	789944	4443334	0.2341	451	1	0.025	1	1159744	157993	1	0	incliner	1	2229848	0.38	1115113	1406184	579270
+
+<THOUGHT>
+Trip loss recorded at $1,115,113.
+
+<THOUGHT>
+Trip RI observed at 38.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 16,700 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+189	3	788105	3509758	0.331	345	1	0.098	0	1123780	305768	0	1	decliner	1	1464795	0.16	2411549	1333276	1323853
+
+<THOUGHT>
+Trip loss recorded at $2,411,549.
+
+<THOUGHT>
+Trip RI observed at 16.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 72,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+190	5	613758	1033636	0.159	377	1	0.05	0	969299	258285	1	1	decliner	1	1689330	0.37	586721	1180547	1205782
+
+<THOUGHT>
+Trip loss recorded at $586,721.
+
+<THOUGHT>
+Trip RI observed at 37.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: received 14,000 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+191	4	465890	3538370	0.29	344	3	0.036	0	1206080	551000	0	0	decliner	1	1484141	0.28	623332	540676	683455
+
+<THOUGHT>
+Trip loss recorded at $623,332.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Typical room (5,000) plus 14,900 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+192	5	545101	4732406	0.2328	153	3	0.03	1	571000	642015	1	0	incliner	1	858516	0.31	492575	589770	322332
+
+<THOUGHT>
+Trip loss recorded at $492,575.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 10,300 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+193	7	136631	4768764	0.2801	63	2	0.111	1	413567	628646	0	0	incliner	0	1266920	0.31	1659700	246002	1482807
+
+<THOUGHT>
+Trip loss recorded at $1,659,700.
+
+<THOUGHT>
+Trip RI observed at 31.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 24,800 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+194	3	172991	3735658	0.1156	337	2	0.064	1	795923	427252	1	1	incliner	0	377175	0.35	229336	1298388	747219
+
+<THOUGHT>
+Trip loss recorded at $229,336.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 4,800 promo chips and 800 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+195	3	104014	2276203	0.1369	228	4	0.114	1	416184	357681	1	0	flat	1	2378808	0.23	1842425	615842	289116
+
+<THOUGHT>
+Trip loss recorded at $1,842,425.
+
+<THOUGHT>
+Trip RI observed at 23.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 33,100 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+196	6	373237	2776360	0.1333	174	2	0.028	1	498090	194018	1	1	flat	0	1657453	0.33	2086963	915339	451671
+
+<THOUGHT>
+Trip loss recorded at $2,086,963.
+
+<THOUGHT>
+Trip RI observed at 33.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 37,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+197	4	118070	4908249	0.2718	471	1	0.061	0	517348	486601	1	0	incliner	1	395028	0.28	1309816	1357522	974504
+
+<THOUGHT>
+Trip loss recorded at $1,309,816.
+
+<THOUGHT>
+Trip RI observed at 28.0%.
+
+<THOUGHT>
+Player is a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: received 27,500 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+198	2	156958	4926219	0.3111	402	1	0.09	1	1431534	394054	0	0	decliner	0	1858242	0.35	1647947	1315244	1274567
+
+<THOUGHT>
+Trip loss recorded at $1,647,947.
+
+<THOUGHT>
+Trip RI observed at 35.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as decliner.
+
+<OFFER>:"
+
+Target: offered Exec room (10,000) plus 29,600 promo chips and 1,000 F&B credit.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+199	2	182074	3034629	0.2874	72	3	0.123	1	1189156	329104	1	0	flat	0	791450	0.4	1819471	299003	714265
+
+<THOUGHT>
+Trip loss recorded at $1,819,471.
+
+<THOUGHT>
+Trip RI observed at 40.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is a lodger.
+
+<THOUGHT>
+Frequency trend tagged as flat.
+
+<OFFER>:"
+
+Target: received 10,900 promo chips and 1,000 F&B credit. Requires special approval due to high combined RI.
+
+
+input: "You are a seasoned veteran in the casino marketing space, and you're job is to create an offer for the following player, using some hints about their play characteristics.
+
+<PLAYER DATA>
+Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+200	5	635017	1025830	0.1076	112	1	0.061	1	292324	293510	0	1	incliner	0	425149	0.2	2478348	420462	828380
+
+<THOUGHT>
+Trip loss recorded at $2,478,348.
+
+<THOUGHT>
+Trip RI observed at 20.0%.
+
+<THOUGHT>
+Player is not a new sign-up.
+
+<THOUGHT>
+Player is not a lodger.
+
+<THOUGHT>
+Frequency trend tagged as incliner.
+
+<OFFER>:"
+
+Target: offered CornerSuite room (30,000) plus 52,000 promo chips and 1,000 F&B credit.

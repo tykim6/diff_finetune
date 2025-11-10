@@ -1,0 +1,12 @@
+{
+  "source_csv": "/workspace/diff_finetune/simulated_player_offers.csv",
+  "tmp_path": "/workspace/diff_finetune/tmp.txt",
+  "splits": {
+    "train": 144,
+    "val": 16,
+    "test": 40
+  },
+  "seed": 42,
+  "test_size": 0.2,
+  "val_size": 0.1
+}
