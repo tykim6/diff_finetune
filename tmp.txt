@@ -1,0 +1,16 @@
+input: "<PLAYER DATA>Player	NoTrips	Last_3_ADT	YTDLoss	YTDRI	n_bets	day_of_trip	p_value	unusual	daily_actual	median_daily_loss	lodger	reactivated	freq_trend	NSU	LargestLoss	TripRI	TripLoss	TripTheo	loss_threshold
+{insert actual data}
+
+<THOUGHT>
+This player lost 2,381,913 with a trip RI of 36.0%. 
+
+<THOUGHT>
+Enhanced RI (2%) due to new sign-up and incliner and already high RI. 
+
+<THOUGHT>
+Lodger, so they are already staying on property 
+
+<OFFER>:"
+
+
+Target: received 35,700 promo chips and 1,000 F&B credit.
